@@ -43,7 +43,7 @@ const About = () => {
             clients, enhancing online engagement and user experience.
           </p>
           {/* Resume Button */}
-          <a
+          <a 
             href="https://drive.google.com/file/d/1KQs4wHhwtRNTZ_wcne9s1m7gfI201EnH/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
