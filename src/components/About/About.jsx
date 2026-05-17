@@ -35,16 +35,16 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            Frontend Developer with 2.7 years of experience in building stable
+            Frontend Developer with around 3 years of experience in building stable
             web applications within fast-paced, collaborative environments.
             Proficient in JavaScript, HTML5, CSS3, Bootstrap, React JS, Tailwind
-            CSS, Redux and SQL. At INNsight Interactive Pvt. Ltd., contributed
+            CSS, Next.js, Redux and SQL. At INNsight Interactive Pvt. Ltd., contributed
             to the development of user-friendly interfaces for hospitality
             clients, enhancing online engagement and user experience.
           </p>
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/1CPzKNrYvjVev1KH2098hXT32oOuTJzyC/view?usp=sharing"
+            href="https://drive.google.com/file/d/1KQs4wHhwtRNTZ_wcne9s1m7gfI201EnH/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
