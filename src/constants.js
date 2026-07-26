@@ -3,6 +3,7 @@ import htmlLogo from "./assets/tech_logo/html.png";
 import cssLogo from "./assets/tech_logo/css.png";
 import javascriptLogo from "./assets/tech_logo/javascript.png";
 import reactjsLogo from "./assets/tech_logo/reactjs.png";
+import nextjs from "./assets/tech_logo/nextjs.png";
 import reduxLogo from "./assets/tech_logo/redux.png";
 import tailwindcssLogo from "./assets/tech_logo/tailwindcss.png";
 import materialuiLogo from "./assets/tech_logo/materialui.png";
@@ -52,6 +53,7 @@ export const SkillsInfo = [
       { name: "CSS", logo: cssLogo },
       { name: "JavaScript", logo: javascriptLogo },
       { name: "React JS", logo: reactjsLogo },
+      { name: "Next JS", logo: nextjs },
       { name: "Redux", logo: reduxLogo },
       { name: "Tailwind CSS", logo: tailwindcssLogo },
       // { name: "Material UI", logo: materialuiLogo },
