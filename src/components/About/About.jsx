@@ -35,16 +35,11 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            Frontend Developer with around 3 years of experience in building stable
-            web applications within fast-paced, collaborative environments.
-            Proficient in JavaScript, HTML5, CSS3, Bootstrap, React JS, Tailwind
-            CSS, Next.js, Redux and SQL. At INNsight Interactive Pvt. Ltd., contributed
-            to the development of user-friendly interfaces for hospitality
-            clients, enhancing online engagement and user experience.
+            Frontend Developer with around 3 years of experience building responsive, scalable, and high-performance web applications using React.js, Next.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap, Redux, and SQL. Experienced in developing reusable UI components, integrating REST APIs, optimizing application performance, and delivering user-centric solutions in Agile environments. Passionate about writing clean, maintainable code and creating seamless user experiences.
           </p>
           {/* Resume Button */}
           <a 
-            href="https://drive.google.com/file/d/1KQs4wHhwtRNTZ_wcne9s1m7gfI201EnH/view?usp=sharing"
+            href="https://drive.google.com/file/d/1TMVaGHFw0DICCJdVv3OHXOcFOwJzU9Pq/view"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
