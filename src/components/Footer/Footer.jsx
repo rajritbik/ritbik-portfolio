@@ -1,10 +1,10 @@
 import React from "react";
 import {
   FaFacebook,
-  FaTwitter,
+  // FaTwitter,
   FaLinkedin,
   FaInstagram,
-  FaYoutube,
+  // FaYoutube,
 } from "react-icons/fa";
 
 const Footer = () => {
@@ -46,24 +46,24 @@ const Footer = () => {
           {[
             {
               icon: <FaFacebook />,
-              link: "https://www.facebook.com/tarun.kaushik.3511041/",
+              link: "https://www.facebook.com/ritbik.raj.9",
             },
-            {
-              icon: <FaTwitter />,
-              link: "https://twitter.com/CodingMaster6?s=09",
-            },
+            // {
+            //   icon: <FaTwitter />,
+            //   link: "https://twitter.com/CodingMaster6?s=09",
+            // },
             {
               icon: <FaLinkedin />,
-              link: "https://www.linkedin.com/in/tarun-kaushik-553b441a4",
+              link: "https://www.linkedin.com/in/ritbikraj/",
             },
             {
               icon: <FaInstagram />,
-              link: "https://www.instagram.com/coding_.master/",
+              link: "https://www.instagram.com/ritbikraj/",
             },
-            {
-              icon: <FaYoutube />,
-              link: "https://www.youtube.com/codingmasteryt",
-            },
+            // {
+            //   icon: <FaYoutube />,
+            //   link: "https://www.youtube.com/codingmasteryt",
+            // },
           ].map((item, index) => (
             <a
               key={index}
