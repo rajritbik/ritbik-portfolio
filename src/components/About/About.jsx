@@ -23,7 +23,7 @@ const About = () => {
           <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-4 text-[#8245ec] leading-tight">
             <span className="text-white">I am a </span>
             <ReactTypingEffect
-              text={["UI Engineer", "UI Developer", "React Developer"]}
+              text={["React Developer", "UI Developer", "Frontend Developer"]}
               speed={100}
               eraseSpeed={50}
               typingDelay={500}
@@ -35,10 +35,17 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            Frontend Developer with around 3 years of experience building responsive, scalable, and high-performance web applications using React.js, Next.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap, Redux, and SQL. Experienced in developing reusable UI components, integrating REST APIs, optimizing application performance, and delivering user-centric solutions in Agile environments. Passionate about writing clean, maintainable code and creating seamless user experiences.
+            React Developer with more than 3.5 years of experience building
+            responsive, scalable, and high-performance web applications using
+            React.js, Next.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS,
+            Bootstrap, Redux, and SQL. Experienced in developing reusable UI
+            components, integrating REST APIs, optimizing application
+            performance, and delivering user-centric solutions in Agile
+            environments. Passionate about writing clean, maintainable code and
+            creating seamless user experiences.
           </p>
           {/* Resume Button */}
-          <a 
+          <a
             href="https://drive.google.com/file/d/1wFDuFCIAMXvjC2gHba4aXV3r-fWa4OPJ/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
